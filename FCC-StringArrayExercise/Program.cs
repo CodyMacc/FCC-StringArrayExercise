@@ -3,6 +3,7 @@
 string[] values = { "12.3", "45", "ABC", "11", "DEF" };
 double finalnum = 0;
 var builder = new StringBuilder();
+// string message = "";
 
 foreach(string i in values)
 {
@@ -13,6 +14,7 @@ foreach(string i in values)
     else
     {
         builder.Append(i);
+        //message += i;
     }
 }
 
